@@ -11,7 +11,7 @@
 3. **First-time launch:** If macOS Gatekeeper blocks the self-signed app, open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** (or run `xattr -cr "/Applications/GlycoWorkbench 26.app"` in Terminal).
 
 ## Directory Layout (`~/Developer/GlycoWorkbench/`)
-- `build.sh` -- Automated single-command build script that compiles `GlycoWorkbench.java`, updates the `.jar` files, builds the `.icns` icon, and packages a self-signed `.dmg` on the Desktop.
+- `build.sh` -- Automated single-command build script with pre-flight checks, dynamic `VERSION`/`DATE_STAMP` overrides (`VERSION` defaults to `26.1`, `DATE_STAMP` defaults to today's `YYMMDD`), full Retina `.icns` iconset generation (`16x16` through `512x512@2x`), `jpackage` DMG packaging, post-build `arm64` launcher and ad-hoc code signature verification, and SHA-256 checksum output. Override version via `./build.sh 26.2` or `VERSION=26.2 ./build.sh` (and optionally `DATE_STAMP=YYMMDD`).
 - `glycoworkbench/` -- Cloned source repository (`alternativeTime/glycoworkbench`) with patched `GlycoWorkbench.java`.
 - `repackage/GlycoWorkbenchMac_Cocoa_x86-64/` -- Pre-compiled EUROCarbDB & third-party `.jar` libraries and compile-time `stubs/` for legacy `DJNativeSwing` / `WebBrowser` classes.
 

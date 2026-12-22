@@ -1,0 +1,5 @@
+repackage/jar_extract/
+repackage/stage/
+repackage/*.iconset/
+repackage/*.icns
+.DS_Store

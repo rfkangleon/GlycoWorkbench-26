@@ -1,0 +1,1 @@
+package chrriis.dj.nativeswing.swtimpl.components; public class WebBrowserWindowOpeningEvent{public JWebBrowser getWebBrowser(){return null;}}

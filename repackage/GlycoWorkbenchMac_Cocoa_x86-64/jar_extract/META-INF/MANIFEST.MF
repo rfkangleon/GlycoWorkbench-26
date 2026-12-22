@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.8.2
+Created-By: 1.6.0_38-b05 (Sun Microsystems Inc.)
+Main-Class: org.eurocarbdb.application.glycoworkbench.GlycoWorkbenchSa
+ feWrapper
+SplashScreen-Image: GlycoWorkbench.png
+Class-Path: lib/BareBonesBrowserLaunch.jar lib/ProteomeCommons.org-IO-
+ 1.0.jar lib/ProteomeCommons.org-IO-T2D-1.0.jar lib/ProteomeCommons.or
+ g-IO-Waters-1.0.jar lib/ProteomeCommons.org-JAF-1.0.jar lib/ProteomeC
+ ommons.org-Tranche-1.0.jar lib/ant-launcher-1.6.5.jar lib/ant-launche
+ r-1.8.1.jar lib/avalon-framework-api-4.3.1.jar lib/avalon-framework-a
+ pi-4.3.jar lib/avalon-framework-impl-4.3.jar lib/batik-anim-1.7.jar l
+ ib/batik-awt-util-1.7.jar lib/batik-bridge-1.7.jar lib/batik-css-1.7.
+ jar lib/batik-dom-1.7.jar lib/batik-ext-1.7.jar lib/batik-extension-1
+ .7.jar lib/batik-gui-util-1.7.jar lib/batik-gvt-1.7.jar lib/batik-js-
+ 1.7.jar lib/batik-parser-1.7.jar lib/batik-script-1.7.jar lib/batik-s
+ vg-dom-1.7.jar lib/batik-svggen-1.7.jar lib/batik-swing-1.7.jar lib/b
+ atik-transcoder-1.7.jar lib/batik-util-1.7.jar lib/batik-xml-1.7.jar 
+ lib/commons-codec-1.3.jar lib/commons-httpclient-3.1.jar lib/commons-
+ io-1.3.1.jar lib/commons-logging-1.1.1.jar lib/commons-logging-api-1.
+ 0.4.jar lib/eurocarb-glycanbuilder-1.0rc.jar lib/eurocarb-glycopeakfi
+ nder-1.0rc.jar lib/eurocarb-molecularframework-1.0rc.jar lib/eurocarb
+ -resourcesdb-1.0rc.jar lib/flamingo-tst.jar lib/flamingo.jar lib/fop-
+ 0.95.jar lib/java-xmlbuilder-1.jar lib/javahelp-2.0.02.jar lib/jaxen-
+ 1.1-beta-9.jar lib/jcommon-1.0.12.jar lib/jdom-1.0.jar lib/jets3t-0.7
+ .3.jar lib/jets3t-gui-0.7.3.jar lib/jfreechart-1.0.9.jar lib/jna.jar 
+ lib/jrap-jdk15-1.0.jar lib/jsr107cache-1.0.jar lib/log4j-1.2.12.jar l
+ ib/looks-2.3.1.jar lib/substance-flamingo.jar lib/substance.jar lib/s
+ wing-layout-1.0.jar lib/trident.jar lib/wggds.jar lib/xercesImpl-2.8.
+ 1.jar lib/xml-apis-ext-1.3.04.jar lib/xmlgraphics-commons-1.3.1.jar e
+ urocarb-glycoworkbench-1.0rc.jar
+

@@ -1,0 +1,1 @@
+package chrriis.dj.nativeswing.swtimpl.components; public class WebBrowserEvent{public JWebBrowser getWebBrowser(){return null;} public String getNewResourceLocation(){return "";}}

@@ -1,0 +1,1 @@
+package chrriis.dj.nativeswing.swtimpl; public class NativeInterface{public static void open(){} public static void runEventPump(){}}

@@ -6,7 +6,7 @@
 - **Runtime:** Eclipse Temurin OpenJDK 21 (`aarch64`)
 
 ## Download & Installation (macOS Apple Silicon)
-1. Download `GlycoWorkbench-26.1-261221.dmg` from the **Releases** section on the right.
+1. Download `GlycoWorkbench-26.1-261222.dmg` from the **Releases** section on the right.
 2. Open the `.dmg` and drag **GlycoWorkbench 26** into your **Applications** folder.
 3. **First-time launch:** If macOS Gatekeeper blocks the self-signed app, open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** (or run `xattr -cr "/Applications/GlycoWorkbench 26.app"` in Terminal).
 
@@ -16,7 +16,7 @@
 - `repackage/GlycoWorkbenchMac_Cocoa_x86-64/` -- Pre-compiled EUROCarbDB & third-party `.jar` libraries and compile-time `stubs/` for legacy `DJNativeSwing` / `WebBrowser` classes.
 
 ## Release History
-### Version 26.1 (`GlycoWorkbench-26.1-261221.dmg`)
+### Version 26.1 (`GlycoWorkbench-26.1-261222.dmg`)
 - Repackaged `eurocarb-glycoworkbench-1.0rc.jar` and all 60+ `lib/*.jar` dependencies for native `arm64` execution without Rosetta 2.
 - Removed deprecated `-d64` flag and set max heap memory to `-Xmx1024M`.
 - Patched `GlycoWorkbench.java` to disable the dead 2013 update server check and update the Home > Information ribbon to display `GlycoWorkbench 26.1` and dynamic `macOS <version> (Apple Silicon)`.
